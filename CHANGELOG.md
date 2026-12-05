@@ -1,3 +1,11 @@
+# v1.4.5
+## 12/05/2026
+
+1. [](#new)
+   * Support the new `bastion-comments` plugin alongside `comments-pro` on
+     post, recipe and standalone comments pages, preferring it when both are
+     enabled.
+
 # v1.4.4
 ## 11/11/2026
 

@@ -40,8 +40,12 @@
 
         {{ bastion_gallery_section() }}
 
-        {% if page.header.comments and config.plugins['comments-pro'].enabled %}
-            {% include 'partials/comments-section.html.twig' ignore missing %}
+        {% if page.header.comments %}
+            {% if config.plugins['bastion-comments'].enabled %}
+                {{ bastion_comments_section() }}
+            {% elseif config.plugins['comments-pro'].enabled %}
+                {% include 'partials/comments-section.html.twig' ignore missing %}
+            {% endif %}
         {% endif %}
 
         {% if show_pagination %}

@@ -2,5 +2,9 @@
 
 {% block content %}
     {{ page.content|raw }}
-    {{ comments_section() }}
+    {% if config.plugins['bastion-comments'].enabled %}
+        {{ bastion_comments_section() }}
+    {% elseif config.plugins['comments-pro'].enabled %}
+        {{ comments_section() }}
+    {% endif %}
 {% endblock %}
